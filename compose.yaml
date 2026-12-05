@@ -1,0 +1,13 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: autopost
+    environment:
+      - VK_API_TOKEN=YOUR_VK_API_TOKEN
+      - TELEGRAM_API_TOKEN=YOUR_TELEGRAM_API_TOKEN
+      - VK_GROUP_ID=YOUR_VK_GROUP_ID
+      - GIGACHAT_CREDENTIALS=YOUR_GIGACHAT_AUTH_KEY
+      - GIGACHAT_SCOPE=GIGACHAT_API_PERS
+    restart: unless-stopped
